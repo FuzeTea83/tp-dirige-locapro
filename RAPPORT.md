@@ -8,7 +8,8 @@ Pour chaque étape : la mesure obtenue (reprise de `results/mesures.json`), la l
 
 | Étape | Base | Mesure obtenue | Limite constatée | Pourquoi passer à la suivante |
 | --- | --- | --- | --- | --- |
-| 1 | PostgreSQL | | | |
+| 1 | PostgreSQL | {"locations confirmées (10 unités, 50 clients)": 10, "table large : colonnes d'attributs": 18, "table large : cases vides (%)": 82.1, "recherche à 3 critères, table large (ms)": 6.511, "recherche à 3 critères, EAV (ms)": 13.702, "jointures en EAV pour 3 critères": 3}
+| La limite constatée est que la table large ne permet pas de gérer des attributs variés pour les équipements. On se retrouve avec beaucoup de cases vides : 82.1%. De plus, la recherche avec les attributs est lente. | On passe à MongoDB car elle permet de gérer des attributs sans avoir à créer de nouvelles colonnes. |
 | 2 | MongoDB | | | |
 | 3 | Redis | | | |
 | 4 | Cassandra | | | |
