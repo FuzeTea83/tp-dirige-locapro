@@ -6,5 +6,12 @@
     "recherche à 3 critères, table large (ms)": 6.511,
     "recherche à 3 critères, EAV (ms)": 13.702,
     "jointures en EAV pour 3 critères": 3
+  },
+  "etape 2": {
+    "location naïve : locations confirmées pour 10 unités": 50,
+    "location atomique : locations confirmées pour 10 unités": 10,
+    "lecture d'une fiche, 1 client, p95 (ms)": 2.099,
+    "lecture d'une fiche, 16 clients, p95 (ms)": 5.371,
+    "lecture d'une fiche, 16 clients, débit (par s)": 4224
   }
 }
